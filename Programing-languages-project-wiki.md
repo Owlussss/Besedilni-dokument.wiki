@@ -12,3 +12,10 @@ analiza problema,
 načrtovanje algoritma,
 kodiranje oziroma implementacija programa,
 preskušanje in vzdrževanje programa.
+
+Artem Vodolazskyi - Sem Artem, naredil sem repozitorij, ustraril sem projekt "Computer program", kjer sem dodal štiri faze stolpcev, umestil Pull Request in Wiki stran, ker sem repository lastnik, naredil sem tudi datoteke v main veji z svojimi podatki in kratkim opisom.
+
+Tim Žoher - Naredil sem datoteke v main veji z svojimi podatki in kratkim opisom. Pomagal sem z ustvarjanjem projekta in s pisanjem wiki strani v slovenščini.
+
+Marko Živković - Naredil sem datoteke v main veji z svojimi podatki in kratkim opisom. Pomagal sem z ustvarjanjem menjikov in oznak.
+Večina stvari so bile narejene od Artema, mi pa smo pomagali.
